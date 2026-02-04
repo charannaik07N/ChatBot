@@ -1,8 +1,6 @@
 # Notes
 
-Maintained by Srivardhan04.
-
-From [François Chollet](https://arcprize.org/blog/oai-o3-pub-breakthrough) a nice definition of what is an `LLM`:
+From (https://arcprize.org/blog/oai-o3-pub-breakthrough) a nice definition of what is an `LLM`:
 
 > We can see LLMs working as a [repository of vector programs](https://fchollet.substack.com/p/how-i-think-about-llm-prompt-engineering).
 When prompted, they will fetch the program that your prompt maps to and "execute" it on the input at hand.

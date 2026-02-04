@@ -4,9 +4,7 @@ Offline RAG Chatbot with Semantic Search powered by Ollama and Vector Database. 
 
 **No cloud API required. Fully privacy-focused. Run completely offline.**
 
-Maintained by Srivardhan04.
-
-[![CI](https://github.com/Srivardhan04/Rag-Chat-Bot/workflows/CI/badge.svg)](https://github.com/Srivardhan04/Rag-Chat-Bot/actions/workflows/ci.yaml)
+[![CI](https://github.com/username/Rag-Chat-Bot/workflows/CI/badge.svg)](https://github.com/username/Rag-Chat-Bot/actions/workflows/ci.yaml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 ## Table of Contents

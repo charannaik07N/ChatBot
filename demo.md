@@ -1,7 +1,5 @@
 ## ChatBot
 
-Maintained by Srivardhan04.
-
 ### Story 1
 
 - Tell me something about Italy. Be concise.
